@@ -83,7 +83,7 @@ function welcomeMessage() {
     }
 
     if (userResponse.toLowerCase() === "saya") {
-        userResponse = "Nila Ika Nur Alia";
+        userResponse = "Moch. Iqbal Purnama";
     }
 
     const welcomeElement = document.getElementById("welcome-speech");
